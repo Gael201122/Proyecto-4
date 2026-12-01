@@ -1,0 +1,5 @@
+﻿.venv/
+venv_grafos/
+venv312/
+__pycache__/
+*.pyc
